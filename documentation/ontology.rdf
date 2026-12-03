@@ -13,11 +13,11 @@
      xmlns:vocab="https://w3id.org/widoco/vocab#"
      xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://edint.es/def/censo-vehiculos">
-        <owl:versionIRI rdf:resource="https://edint.es/def/censo-vehiculos/0.2.1"/>
+        <owl:versionIRI rdf:resource="https://edint.es/def/censo-vehiculos/0.2.2"/>
         <terms:abstract xml:lang="es">El propósito de esta ontología es el de proporcionar un vocabulario común para la representación de las entidades y datos principales del censo o registro de vehículos. Su alcance se limita a los datos que pueden ser utilizados con los propósitos de cobro de impuestos por parte de las entidades locales o de gestión de la movilidad (permisos de aparcamiento, permisos de acceso a zonas específicas, etc.), que son parte de las funciones habituales de las entidades locales. Quedan fuera del alcance de la ontología otros aspectos relacionados con los vehículos, como pueden ser los datos de sus permisos de circulación, inspecciones técnicas, etc., que podrían ser objeto de una extensión de esta ontología o de su evolución en el futuro, si se considera relevante.</terms:abstract>
         <terms:abstract xml:lang="en">The purpose of this ontology is to provide a common vocabulary for representing the key entities and data associated with vehicle registration or vehicle census records. Its scope is limited to data used for local government functions such as tax collection and mobility management (e.g., parking permits, access permits for specific zones). Aspects such as vehicle registration certificates and technical inspection records fall outside the scope of this ontology, though they could be addressed through future extensions or updates if deemed relevant.</terms:abstract>
-        <terms:bibliographicCitation xml:lang="en">EDINT Vehicle Census Ontology. EDINT. Revision: v0.2.1.</terms:bibliographicCitation>
-        <terms:bibliographicCitation xml:lang="es">Ontología EDINT del Censo de Vehículos. EDINT. Revisión: v0.2.1.</terms:bibliographicCitation>
+        <terms:bibliographicCitation xml:lang="en">EDINT Vehicle Census Ontology. EDINT. Revision: v0.2.2.</terms:bibliographicCitation>
+        <terms:bibliographicCitation xml:lang="es">Ontología EDINT del Censo de Vehículos. EDINT. Revisión: v0.2.2.</terms:bibliographicCitation>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-01-29</terms:created>
         <terms:creator rdf:nodeID="genid1"/>
         <terms:creator rdf:nodeID="genid2"/>
@@ -26,9 +26,9 @@
         <terms:creator rdf:nodeID="genid5"/>
         <terms:description xml:lang="es">El propósito de esta ontología es el de proporcionar un vocabulario común para la representación de las entidades y datos principales del censo o registro de vehículos. Su alcance se limita a los datos que pueden ser utilizados con los propósitos de cobro de impuestos por parte de las entidades locales o de gestión de la movilidad (permisos de aparcamiento, permisos de acceso a zonas específicas, etc.), que son parte de las funciones habituales de las entidades locales. Quedan fuera del alcance de la ontología otros aspectos relacionados con los vehículos, como pueden ser los datos de sus permisos de circulación, inspecciones técnicas, etc., que podrían ser objeto de una extensión de esta ontología o de su evolución en el futuro, si se considera relevante.</terms:description>
         <terms:description xml:lang="en">The purpose of this ontology is to provide a common vocabulary for representing the main entities and data of the vehicle census or registry. Its scope is limited to the data that may be used for purposes such as tax collection by local authorities or mobility management (parking permits, access permits to specific zones, etc.), which are part of the usual functions of local entities. Other aspects related to vehicles, such as data concerning driving permits, technical inspections, and similar information, are outside the scope of this ontology. These could be addressed through an extension of this ontology or through its future evolution, if considered relevant.</terms:description>
-        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-10</terms:issued>
+        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</terms:issued>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-10</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</terms:modified>
         <terms:publisher rdf:nodeID="genid6"/>
         <terms:title xml:lang="en">EDINT Vehicle Census Ontology</terms:title>
         <terms:title xml:lang="es">Ontología EDINT del Censo de Vehículos</terms:title>
@@ -36,8 +36,8 @@
         <vann:preferredNamespaceUri>https://edint.es/def/censo-vehiculos#</vann:preferredNamespaceUri>
         <rdfs:label xml:lang="es">Censo de Vehículos</rdfs:label>
         <rdfs:label xml:lang="en">Vehicle Census</rdfs:label>
-        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-censo-vehiculos/releases/tag/v0.2.0"/>
-        <owl:versionInfo>0.2.1</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-censo-vehiculos/releases/tag/v0.2.1"/>
+        <owl:versionInfo>0.2.2</owl:versionInfo>
         <schema:codeRepository rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-censo-vehiculos"/>
         <schema:creativeWorkStatus xml:lang="en">Ontology Specification</schema:creativeWorkStatus>
         <schema:funding>Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)</schema:funding>
